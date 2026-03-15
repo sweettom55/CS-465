@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Boston",
+    "length": "3 days",
+    "resort": "Omni Parker House",
+    "price": "$500",
+    "description": "Explore historic Boston with guided tours and great food."
+  },
+  {
+    "name": "New York",
+    "length": "4 days",
+    "resort": "The New Yorker Hotel",
+    "price": "$750",
+    "description": "Experience the excitement of New York City with sightseeing and shopping."
+  },
+  {
+    "name": "California",
+    "length": "5 days",
+    "resort": "Hilton Anaheim",
+    "price": "$950",
+    "description": "Enjoy sunny California with beaches and entertainment."
+  }
+]

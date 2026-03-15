@@ -1,7 +1,24 @@
 <h1>{{title}}</h1>
 
-<p>{{message}}</p>
+<h2>Available Trips</h2>
 
-<p>Welcome to the Travlr Getaways travel page.</p>
+<div class="trip-container">
 
+{{#each trips}}
+<div class="trip-card">
+
+<h3>{{name}}</h3>
+
+<p><strong>Length:</strong> {{length}}</p>
+<p><strong>Resort:</strong> {{resort}}</p>
+<p><strong>Price:</strong> {{price}}</p>
+
+<p>{{description}}</p>
+
+</div>
+{{/each}}
+
+</div>
+
+<br>
 <a href="/">Home</a>

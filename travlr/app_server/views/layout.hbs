@@ -2,6 +2,37 @@
 <html>
 <head>
     <title>{{title}}</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f4f4f4;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .trip-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .trip-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            width: 250px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .trip-card h3 {
+            margin-top: 0;
+            color: #0077cc;
+        }
+    </style>
 </head>
 <body>
     {{{body}}}
