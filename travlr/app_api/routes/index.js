@@ -1,17 +1,9 @@
 var express = require('express');
 var router = express.Router();
-var mongoose = require('mongoose');
 
-var Trip = mongoose.model('Trip');
+var ctrlTrips = require('../controllers/trips');
 
-router.get('/trips', function(req, res) {
-  Trip.find({})
-    .then(function(trips) {
-      res.status(200).json(trips);
-    })
-    .catch(function(err) {
-      res.status(500).json(err);
-    });
-});
+router.get('/trips', ctrlTrips.tripsList);
+router.get('/trips/:tripCode', ctrlTrips.tripsFindByCode);
 
 module.exports = router;
