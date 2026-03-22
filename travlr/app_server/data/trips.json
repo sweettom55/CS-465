@@ -2,22 +2,28 @@
   {
     "name": "Boston",
     "length": "3 days",
+    "start": "2026-04-15",
     "resort": "Omni Parker House",
-    "price": "$500",
-    "description": "Explore historic Boston with guided tours and great food."
+    "perPerson": 500,
+    "image": "boston.jpg",
+    "description": "Explore historic Boston."
   },
   {
     "name": "New York",
     "length": "4 days",
+    "start": "2026-05-10",
     "resort": "The New Yorker Hotel",
-    "price": "$750",
-    "description": "Experience the excitement of New York City with sightseeing and shopping."
+    "perPerson": 750,
+    "image": "newyork.jpg",
+    "description": "Experience New York City."
   },
   {
     "name": "California",
     "length": "5 days",
+    "start": "2026-06-20",
     "resort": "Hilton Anaheim",
-    "price": "$950",
-    "description": "Enjoy sunny California with beaches and entertainment."
+    "perPerson": 950,
+    "image": "california.jpg",
+    "description": "Enjoy sunny California."
   }
 ]
