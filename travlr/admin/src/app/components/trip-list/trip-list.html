@@ -1,0 +1,16 @@
+<h1>Trips</h1>
+
+<app-trip-form
+  [trip]="selectedTrip"
+  (tripSaved)="saveTrip()">
+</app-trip-form>
+
+<p>Total trips: {{ trips.length }}</p>
+
+<div *ngFor="let trip of trips">
+  <app-trip-card
+    [trip]="trip"
+    (edit)="editTrip($event)"
+    (delete)="deleteTrip($event)">
+  </app-trip-card>
+</div>

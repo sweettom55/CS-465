@@ -1,0 +1,42 @@
+<h2>{{ trip._id ? 'Edit Trip' : 'Add Trip' }}</h2>
+
+<form (ngSubmit)="onSubmit()">
+  <p>
+    <label>Name:</label><br>
+    <input type="text" [(ngModel)]="trip.name" name="name" required>
+  </p>
+
+  <p>
+    <label>Length:</label><br>
+    <input type="text" [(ngModel)]="trip.length" name="length" required>
+  </p>
+
+  <p>
+    <label>Start Date:</label><br>
+    <input type="date" [(ngModel)]="trip.start" name="start" required>
+  </p>
+
+  <p>
+    <label>Resort:</label><br>
+    <input type="text" [(ngModel)]="trip.resort" name="resort" required>
+  </p>
+
+  <p>
+    <label>Price Per Person:</label><br>
+    <input type="number" [(ngModel)]="trip.perPerson" name="perPerson" required>
+  </p>
+
+  <p>
+    <label>Image:</label><br>
+    <input type="text" [(ngModel)]="trip.image" name="image" required>
+  </p>
+
+  <p>
+    <label>Description:</label><br>
+    <textarea [(ngModel)]="trip.description" name="description" required></textarea>
+  </p>
+
+  <button type="submit">
+    {{ trip._id ? 'Update Trip' : 'Add Trip' }}
+  </button>
+</form>
