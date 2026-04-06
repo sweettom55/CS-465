@@ -4,6 +4,8 @@ import { TripDataService } from '../../services/trip-data';
 import { Trip } from '../../models/trip';
 import { TripCardComponent } from '../trip-card/trip-card';
 import { TripFormComponent } from '../trip-form/trip-form';
+import { Router } from '@angular/router';
+import { AuthService } from '../../services/auth.service';
 
 @Component({
   selector: 'app-trip-list',
@@ -15,15 +17,21 @@ import { TripFormComponent } from '../trip-form/trip-form';
 export class TripListComponent implements OnInit {
 
   trips: Trip[] = [];
-
   selectedTrip: Trip = this.emptyTrip();
 
   constructor(
     private tripService: TripDataService,
-    private cdr: ChangeDetectorRef
+    private cdr: ChangeDetectorRef,
+    private router: Router,
+    private authService: AuthService
   ) {}
 
   ngOnInit(): void {
+    if (!this.authService.isLoggedIn()) {
+      this.router.navigate(['/login']);
+      return;
+    }
+
     this.loadTrips();
   }
 

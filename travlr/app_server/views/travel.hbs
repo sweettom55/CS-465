@@ -1,24 +1,14 @@
-<h1>{{title}}</h1>
-
-<h2>Available Trips</h2>
-
-<div class="trip-container">
+<h1>Travel</h1>
 
 {{#each trips}}
-<div class="trip-card">
-
-<h3>{{name}}</h3>
-
-<p><strong>Length:</strong> {{length}}</p>
-<p><strong>Resort:</strong> {{resort}}</p>
-<p><strong>Price:</strong> {{price}}</p>
-
-<p>{{description}}</p>
-
-</div>
+  <div>
+    <h2>{{this.name}}</h2>
+    <p>{{this.description}}</p>
+    <p><strong>Length:</strong> {{this.length}}</p>
+    <p><strong>Start:</strong> {{this.start}}</p>
+    <p><strong>Resort:</strong> {{this.resort}}</p>
+    <p><strong>Price Per Person:</strong> ${{this.perPerson}}</p>
+    <img src="/images/{{this.image}}" alt="{{this.name}}" width="300">
+    <hr>
+  </div>
 {{/each}}
-
-</div>
-
-<br>
-<a href="/">Home</a>
